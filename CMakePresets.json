@@ -1,0 +1,24 @@
+{
+  "version": 4,
+  "include": [
+    "../CMakePresets.json"
+  ],
+  "configurePresets": [
+    {
+      "inherits": "linux-base",
+      "name": "default",
+      "cacheVariables": {
+        "JSONCPP_WITH_TESTS": "OFF",
+        "BUILD_SHARED_LIBS": "OFF",
+        "BUILD_OBJECT_LIBS": "OFF"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+        "name": "default",
+        "cleanFirst": true,
+        "configurePreset": "default"
+    }
+  ]
+}
